@@ -1,0 +1,15 @@
+# Netlify Configuration File
+# Designed to build and host your Performance Marketing Portfolio flawlessly.
+
+[build]
+  # The directory that contains the deploy-ready HTML/CSS/JS assets after compiling
+  publish = "dist"
+  
+  # The command Netlify should run to build your high-converting portfolio website
+  command = "npm run build"
+
+# Redirect rule to handle React router fallback if you decide to add routes later
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
